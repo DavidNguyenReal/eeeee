@@ -1,0 +1,8 @@
+﻿  communication.cpp
+  main.cpp
+C:\Users\epicv\source\repos\lemon external 3\lemon external 3\communication.cpp(20,32): warning C4312: 'reinterpret_cast': conversion from 'i32' to 'HANDLE' of greater size
+  Generating code
+  Previous IPDB not found, fall back to full compilation.
+  All 65 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+  lemon external 3.vcxproj -> C:\Users\epicv\source\repos\lemon external 3\build\lemon external 3.exe
